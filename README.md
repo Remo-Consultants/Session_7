@@ -81,7 +81,7 @@ The `Net` class defines a sophisticated CNN featuring four distinct convolutiona
 
 **Visual Representation of Model Architecture:**
 
-![Model Architecture Diagram](Images/'Model architecture'.png)
+![Model Architecture Diagram](https://github.com/Remo-Consultants/Session_7/blob/main/Images/Model%20architecture.png)
 
 
 ### Convolutional Layers Present:
