@@ -8,7 +8,7 @@ The CIFAR-10 dataset is a widely used benchmark in machine learning, consisting 
 
 **Illustration of CIFAR-10 Images:**
 
-![CIFAR-10 Sample Images](images/cifar10_samples.png)
+![CIFAR-10 Sample Images](Images/CIFAR10.jpg)
 
 ### 2. Derived CIFAR-10 Statistics
 
@@ -25,7 +25,7 @@ Data augmentation is a critical technique to prevent overfitting and improve the
 
 **Illustration of Data Augmentations:**
 
-![Data Augmentation Examples](images/augmentation_examples.png)
+![Data Augmentation Examples](Images/Augmentation.png)
 
 ### 4. Detailed Data Augmentation Techniques
 
@@ -81,7 +81,7 @@ The `Net` class defines a sophisticated CNN featuring four distinct convolutiona
 
 **Visual Representation of Model Architecture:**
 
-![Model Architecture Diagram](images/model_architecture.png)
+![Model Architecture Diagram](Images/'Model architecture'.png)
 
 
 ### Convolutional Layers Present:
